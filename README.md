@@ -2,7 +2,7 @@
 
 ## About Me
 
-Financial Reporting Specialist based in Accra, Ghana. I build automated Power BI financial reporting systems that eliminate the manual work and give CFOs real-time insight into what their business is actually doing.
+Financial Reporting Specialist based in Kumasi, Ghana. I build automated Power BI financial reporting systems that eliminate the manual work and give CFOs real-time insight into what their business is actually doing.
 
 
 ## Technologies & Tools
